@@ -10,7 +10,7 @@ int main()
         cin >> n;
         string s;
         cin >> s;
-        char fre[26] = {0};
+        int fre[26] = {0};
         for (int i = 0; i < n; i++)
         {
             fre[s[i] - 'A']++;
