@@ -16,8 +16,8 @@ int main()
         int n;
         char c;
         cin >> n >> c;
-        fun(n, c);
-        cout << "\n";
+        fun(n, c);//function call
+        cout << "\n";//new line print, evabe korle time complexity kome jay
     }
     return 0;
 }
